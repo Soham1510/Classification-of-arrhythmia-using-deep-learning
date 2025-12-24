@@ -1,4 +1,5 @@
-# Classification-of-arrhythmia-using-deep-learning
+# ECG Arrhythmia Classification using Deep Learning with 2D Spectral Image Representation
+
 A comprehensive system for classifying cardiac arrhythmias using deep learning techniques with 2D ECG spectral image representation and an interactive Streamlit UI with 12 specialized interfaces.
 
 ## 🚀 Features
